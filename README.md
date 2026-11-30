@@ -32,3 +32,5 @@ ${\textsf{\color{#f7c4cf}𖦹 ׂ 𓈒 🥞  ⋆ ۪ 𝕚 𝕒𝕞 𝕙𝕖, 𝕒�
 <p align="center">
 <img width="1200" height="368" alt="Untitled design" src="https://github.com/user-attachments/assets/7709d73d-ac78-4b9b-b938-ce5bb92ddb15" />
 
+<p align="center">
+♫⋆｡♪ oh! well i never! was there ever a cat so clever as magical mr mistoffelees! ₊˚♬ ﾟ.
