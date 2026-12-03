@@ -20,6 +20,8 @@ ${\textsf{\color{#f7c4cf}𖦹 ׂ 𓈒 🥞  ⋆ ۪ 𝕚 𝕒𝕞 𝕙𝕖, 𝕒�
 <p align="center">
 ➤ w2i if i'm not visibly active, i am mostly afk :]
 <p align="center">
+➤ sign my ata & strawpage 🖋️‼️
+<p align="center">
 ➤ okidokidoki like and subscribee !! 😋😋
 <p align="center">
  ˚｡⋅˚₊‧ ୨୧ ‧₊˚ ⋅
