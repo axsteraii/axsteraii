@@ -18,6 +18,8 @@ sign my tree!!! https://colormytree.me/2026/01M951QAGKFQHX271ZGPV6RPJP
 <p align="center">
 ➤ don't spam friend req!! i will not accept unless we int often
 <p align="center">
+➤ on a similar note,, if we are friends you may ask for my discord! i am rarely active there thou
+<p align="center">
 ➤ 20+ iwecuf
 <p align="center">
 ➤ w2i if i'm not visibly active, i am mostly afk :]
