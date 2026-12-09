@@ -40,3 +40,6 @@ sign my tree!!! https://colormytree.me/2026/01M951QAGKFQHX271ZGPV6RPJP
 
 <p align="center">
 ♫⋆｡♪ oh! well i never! was there ever a cat so clever as magical mr mistoffelees! ₊˚♬ ﾟ.
+
+<p align="center">
+<img width="1200" height="368" alt="Your paragraph text" src="https://github.com/user-attachments/assets/a82e0ca6-f2b2-42f2-9d5f-80b6b2bc788c" />
