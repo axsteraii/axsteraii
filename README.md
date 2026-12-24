@@ -1,5 +1,5 @@
 <h1 p align="center">
-hihi everynyan !! i will be offline starting a bit after christmas to the end of jan,, i've got a lotta stuff goin on heh.. i may appear every now and then but like probably not for very long !! ANYWAYS HAPPY NEW YEAR EVERYPONY OKOKOK BYE BYE CYA NEXT YEAR !!!!!
+hihi everynyan !! i will NOT be online on pt starting from a bit after christmas to the end of jan,, i've got a lotta stuff goin on heh.. there might be like dua percentage that i'll be online but like umm ,, i haven't evaporated or anything dw dw ^_^ ANYWAYS HAPPY NEW YEAR EVERYPONY OKOKOK BYE BYE CYA NEXT YEAR !!!!
 
 <h2 p align="center">
 ${\textsf{\color{#f7c4cf}𖦹 ׂ 𓈒 🥞  ⋆ ۪ 𝕚 𝕒𝕞 𝕙𝕖, 𝕒𝕟𝕕 𝕨𝕖 𝕒𝕣𝕖 𝕥𝕙𝕖𝕪. 𝕤𝕡𝕝𝕚𝕥 𝕔𝕒𝕣𝕕! 🍨｡𖦹°‧ ˚₊ ·}}$
